@@ -1,0 +1,1457 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NEXORA Gaming Zone — Jatani, Odisha</title>
+    <meta
+      name="description"
+      content="NEXORA Gaming Zone in Jatani, Odisha. PS5 gaming, Sim Racing, Kids Zone, Gaming Passes, 17 featured titles, and instant WhatsApp slot booking."
+    />
+    <meta property="og:title" content="NEXORA Gaming Zone — Jatani, Odisha" />
+    <meta
+      property="og:description"
+      content="More Than Just a Game Zone.. It's Your Ultimate Hangout! Grab a Bite, Win the Fight! Book PS5 & Sim Racing slots in Jatani, Odisha."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Fonts: Orbitron (Display) & Inter (Body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Orbitron:wght@600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              nexora: {
+                bg: '#06070d',
+                surface: '#0c0f1d',
+                elevated: '#12162b',
+                cyan: '#00e5ff',
+                purple: '#a855f7',
+                pink: '#ec4899',
+                gold: '#facc15',
+              },
+            },
+            fontFamily: {
+              display: ['Orbitron', 'sans-serif'],
+              sans: ['Inter', 'system-ui', 'sans-serif'],
+            },
+          },
+        },
+      };
+    </script>
+
+    <style>
+      :root {
+        color-scheme: dark;
+      }
+
+      body {
+        background-color: #06070d;
+        color: #f1f5f9;
+        font-family: 'Inter', system-ui, sans-serif;
+        -webkit-font-smoothing: antialiased;
+        overflow-x: hidden;
+      }
+
+      .font-display {
+        font-family: 'Orbitron', sans-serif;
+      }
+
+      .tabular-nums {
+        font-variant-numeric: tabular-nums;
+      }
+
+      .text-balance {
+        text-wrap: balance;
+      }
+
+      /* Subtle futuristic ambient backdrop */
+      .hero-backdrop {
+        background:
+          radial-gradient(60% 50% at 50% 0%, rgba(0, 229, 255, 0.14) 0%, transparent 70%),
+          radial-gradient(45% 40% at 85% 25%, rgba(236, 72, 153, 0.12) 0%, transparent 70%),
+          radial-gradient(45% 40% at 15% 30%, rgba(168, 85, 247, 0.12) 0%, transparent 70%);
+      }
+
+      /* Clean neon hairline framing matching the poster */
+      .neon-card {
+        background: linear-gradient(180deg, rgba(16, 20, 38, 0.92) 0%, rgba(10, 12, 24, 0.96) 100%);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        transition: border-color 180ms cubic-bezier(0.16, 1, 0.3, 1), transform 180ms cubic-bezier(0.16, 1, 0.3, 1);
+      }
+
+      .neon-card-cyan {
+        border-color: rgba(0, 229, 255, 0.35);
+        box-shadow: 0 0 24px -10px rgba(0, 229, 255, 0.25);
+      }
+
+      .neon-card-purple {
+        border-color: rgba(168, 85, 247, 0.35);
+        box-shadow: 0 0 24px -10px rgba(168, 85, 247, 0.25);
+      }
+
+      .neon-card-pink {
+        border-color: rgba(236, 72, 153, 0.35);
+        box-shadow: 0 0 24px -10px rgba(236, 72, 153, 0.25);
+      }
+
+      .neon-gradient-btn {
+        background: linear-gradient(90deg, #00e5ff 0%, #a855f7 52%, #ec4899 100%);
+      }
+
+      .neon-gradient-btn:hover {
+        filter: brightness(1.08);
+      }
+
+      /* Logo crop container: trims transparent space below and above the artwork in 768x1024 logo.png */
+      .logo-crop-box {
+        position: relative;
+        overflow: hidden;
+        aspect-ratio: 11 / 5;
+      }
+
+      .logo-crop-img {
+        position: absolute;
+        left: 50%;
+        top: 0;
+        width: 140%;
+        max-width: none;
+        height: auto;
+        transform: translate(-51%, -1.8%);
+        pointer-events: none;
+        user-select: none;
+      }
+
+      /* Custom focus ring for keyboard accessibility */
+      :focus-visible {
+        outline: 2px solid #00e5ff;
+        outline-offset: 2px;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+        *,
+        *::before,
+        *::after {
+          transition-duration: 0.01ms !important;
+          animation-duration: 0.01ms !important;
+        }
+      }
+    </style>
+  </head>
+
+  <body class="bg-[#06070d] text-slate-100 selection:bg-cyan-400/30 selection:text-cyan-100">
+    <!-- Top Navigation Bar (3-zone contract) -->
+    <header class="sticky top-0 z-40 border-b border-white/10 bg-[#06070d]/90 backdrop-blur-md">
+      <div class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-2.5 sm:px-6 md:gap-8">
+        <!-- Zone 1: Brand Mark -->
+        <a
+          href="#top"
+          class="flex shrink-0 items-center whitespace-nowrap focus-visible:rounded-md"
+          aria-label="NEXORA Gaming Zone Home"
+        >
+          <div class="logo-crop-box w-28 sm:w-32">
+            <img
+              src="/assets/aistudio/logo_e340b3f9.png"
+              alt="NEXORA Gaming Zone"
+              class="logo-crop-img"
+              onerror="handleLogoError(this)"
+            />
+            <div class="logo-svg-fallback hidden h-full w-full items-center gap-2">
+              <svg viewBox="0 0 180 64" class="h-full w-full" aria-hidden="true">
+                <defs>
+                  <linearGradient id="nexGradHeader" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="#00e5ff" />
+                    <stop offset="50%" stop-color="#a855f7" />
+                    <stop offset="100%" stop-color="#ec4899" />
+                  </linearGradient>
+                </defs>
+                <circle cx="28" cy="32" r="22" fill="#0c0f1d" stroke="url(#nexGradHeader)" stroke-width="2.5" />
+                <path d="M19 42V22l18 20V22" fill="none" stroke="url(#nexGradHeader)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                <rect x="20" y="30" width="16" height="8" rx="4" fill="#06070d" stroke="#00e5ff" stroke-width="1.5" />
+                <circle cx="24" cy="34" r="1.2" fill="#00e5ff" />
+                <circle cx="32" cy="34" r="1.2" fill="#ec4899" />
+                <text x="58" y="40" fill="url(#nexGradHeader)" font-family="Orbitron, sans-serif" font-weight="800" font-size="22" letter-spacing="1.5">NEXORA</text>
+              </svg>
+            </div>
+          </div>
+        </a>
+
+        <!-- Zone 2: Single-line Nav Links -->
+        <nav class="hidden items-center gap-6 text-sm font-medium text-slate-300 md:flex" aria-label="Primary Navigation">
+          <a href="#rates" class="whitespace-nowrap shrink-0 transition-colors hover:text-cyan-300">Rates</a>
+          <a href="#passes" class="whitespace-nowrap shrink-0 transition-colors hover:text-cyan-300">Passes</a>
+          <a href="#games" class="whitespace-nowrap shrink-0 transition-colors hover:text-cyan-300">Games</a>
+          <a href="#location" class="whitespace-nowrap shrink-0 transition-colors hover:text-cyan-300">Location</a>
+        </nav>
+
+        <!-- Zone 3: Single Primary Action -->
+        <div class="flex shrink-0 items-center gap-3">
+          <a
+            href="#booking"
+            class="neon-gradient-btn inline-flex min-h-[40px] items-center justify-center rounded-lg px-4 py-2 text-xs font-bold tracking-wide text-slate-950 whitespace-nowrap shrink-0 transition-transform active:scale-[0.98] sm:text-sm"
+          >
+            Book Slot
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- Hero Section -->
+      <section class="hero-backdrop relative border-b border-white/10">
+        <div class="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-16 lg:py-20">
+          <div class="mx-auto flex max-w-3xl flex-col items-center text-center">
+            <!-- Hero Logo -->
+            <div class="logo-crop-box mb-5 w-56 sm:w-72">
+              <img
+                src="/assets/aistudio/logo_e340b3f9.png"
+                alt="NEXORA Gaming Zone Logo"
+                class="logo-crop-img"
+                onerror="handleLogoError(this)"
+              />
+              <div class="logo-svg-fallback hidden h-full w-full items-center justify-center">
+                <svg viewBox="0 0 280 96" class="h-full w-full" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="nexGradHero" x1="0%" y1="0%" x2="100%" y2="0%">
+                      <stop offset="0%" stop-color="#00e5ff" />
+                      <stop offset="50%" stop-color="#a855f7" />
+                      <stop offset="100%" stop-color="#ec4899" />
+                    </linearGradient>
+                  </defs>
+                  <circle cx="140" cy="30" r="24" fill="#0c0f1d" stroke="url(#nexGradHero)" stroke-width="2.5" />
+                  <path d="M130 41V19l20 22V19" fill="none" stroke="url(#nexGradHero)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                  <rect x="129" y="27" width="22" height="10" rx="5" fill="#06070d" stroke="#00e5ff" stroke-width="1.5" />
+                  <circle cx="135" cy="32" r="1.5" fill="#00e5ff" />
+                  <circle cx="145" cy="32" r="1.5" fill="#ec4899" />
+                  <text x="140" y="84" text-anchor="middle" fill="url(#nexGradHero)" font-family="Orbitron, sans-serif" font-weight="900" font-size="34" letter-spacing="3">NEXORA</text>
+                </svg>
+              </div>
+            </div>
+
+            <p class="mb-3 text-xs font-medium tracking-wide text-cyan-300 sm:text-sm">
+              Jatani, Odisha <span aria-hidden="true" class="mx-1.5 text-slate-500">·</span> PlayStation 5 &amp; Sim Racing Arena
+            </p>
+
+            <h1
+              class="font-display text-balance mb-4 font-extrabold tracking-tight text-white"
+              style="font-size: clamp(1.85rem, 4.2vw, 3.35rem); line-height: 1.15;"
+            >
+              More Than Just a Game Zone.. It's Your Ultimate Hangout!
+            </h1>
+
+            <p class="font-display mb-7 text-lg font-bold tracking-wide text-yellow-400 sm:text-xl">
+              Grab a Bite, Win the Fight!
+            </p>
+
+            <!-- Hero CTAs -->
+            <div class="mb-8 flex flex-wrap items-center justify-center gap-3.5">
+              <a
+                href="#booking"
+                class="neon-gradient-btn inline-flex min-h-[44px] items-center justify-center rounded-lg px-6 py-3 text-sm font-bold text-slate-950 whitespace-nowrap transition-transform active:scale-[0.98]"
+              >
+                Book Slot on WhatsApp
+              </a>
+              <a
+                href="#games"
+                class="inline-flex min-h-[44px] items-center justify-center rounded-lg border border-cyan-400/40 bg-white/5 px-6 py-3 text-sm font-semibold text-cyan-200 whitespace-nowrap transition-colors hover:border-cyan-300 hover:bg-cyan-400/10"
+              >
+                Browse 17 Featured Games
+              </a>
+            </div>
+
+            <!-- Click-to-Call Contacts -->
+            <div class="flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-sm text-slate-300">
+              <span class="text-slate-400">Call or WhatsApp:</span>
+              <a
+                href="tel:+919692714454"
+                class="inline-flex min-h-[40px] items-center gap-1.5 font-semibold text-white tabular-nums transition-colors hover:text-cyan-300"
+              >
+                <svg class="h-4 w-4 text-cyan-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                </svg>
+                9692714454
+              </a>
+              <span aria-hidden="true" class="text-slate-600">|</span>
+              <a
+                href="tel:+919776133999"
+                class="inline-flex min-h-[40px] items-center gap-1.5 font-semibold text-white tabular-nums transition-colors hover:text-pink-300"
+              >
+                <svg class="h-4 w-4 text-pink-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                </svg>
+                9776133999
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Rates & Happy Hours Section -->
+      <section id="rates" class="mx-auto max-w-6xl px-4 py-14 sm:px-6">
+        <div class="mb-8 flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
+          <div>
+            <p class="mb-1 text-xs font-semibold tracking-wider text-cyan-400 uppercase">Transparent Pricing</p>
+            <h2 class="font-display text-2xl font-bold tracking-tight text-white sm:text-3xl">
+              Gaming Rates &amp; Happy Hours
+            </h2>
+          </div>
+          <p class="text-sm text-slate-400">
+            Click any rate below to load it into the booking calculator.
+          </p>
+        </div>
+
+        <!-- 3-Column Rate Cards matching the poster -->
+        <div class="grid grid-cols-1 gap-6 md:grid-cols-3">
+          <!-- Card 1: Kids Zone (5-12) -->
+          <div class="neon-card neon-card-purple flex flex-col justify-between rounded-xl p-6">
+            <div>
+              <div class="mb-4 flex items-center justify-between gap-2">
+                <h3 class="font-display text-lg font-bold text-cyan-300">KIDS ZONE (5–12)</h3>
+                <span class="text-xs font-medium text-slate-400">Ages 5–12</span>
+              </div>
+              <button
+                type="button"
+                onclick="quickSelectPlan('kids', 'kids-1h')"
+                class="group flex w-full min-h-[52px] items-center justify-between rounded-lg border border-white/10 bg-white/[0.03] px-4 py-3 text-left transition-colors hover:border-purple-400/60 hover:bg-purple-500/10"
+              >
+                <span class="text-sm font-medium text-slate-200 group-hover:text-white">1 Hour</span>
+                <span class="font-display text-xl font-bold text-white tabular-nums">₹79</span>
+              </button>
+            </div>
+
+            <div class="mt-6 border-t border-white/10 pt-4">
+              <div class="flex items-center justify-between text-sm">
+                <span class="text-slate-300">Extra Player</span>
+                <span class="font-display font-bold text-pink-300 tabular-nums">+₹50/player</span>
+              </div>
+              <p class="mt-1.5 text-xs text-slate-400">
+                Dedicated family-friendly PS5 titles for young gamers.
+              </p>
+            </div>
+          </div>
+
+          <!-- Card 2: Standard PS5 Rates -->
+          <div class="neon-card neon-card-cyan flex flex-col justify-between rounded-xl p-6">
+            <div>
+              <div class="mb-4 flex items-center justify-between gap-2">
+                <h3 class="font-display text-lg font-bold text-cyan-300">STANDARD RATES</h3>
+                <span class="text-xs font-medium text-slate-400">PlayStation 5</span>
+              </div>
+              <div class="space-y-2.5">
+                <button
+                  type="button"
+                  onclick="quickSelectPlan('standard', 'ps5-1h')"
+                  class="group flex w-full min-h-[48px] items-center justify-between rounded-lg border border-white/10 bg-white/[0.03] px-4 py-2.5 text-left transition-colors hover:border-cyan-400/60 hover:bg-cyan-400/10"
+                >
+                  <span class="text-sm font-medium text-slate-200 group-hover:text-white">1 Hour</span>
+                  <span class="font-display text-xl font-bold text-white tabular-nums">₹149</span>
+                </button>
+                <button
+                  type="button"
+                  onclick="quickSelectPlan('standard', 'ps5-2h')"
+                  class="group flex w-full min-h-[48px] items-center justify-between rounded-lg border border-white/10 bg-white/[0.03] px-4 py-2.5 text-left transition-colors hover:border-cyan-400/60 hover:bg-cyan-400/10"
+                >
+                  <span class="text-sm font-medium text-slate-200 group-hover:text-white">2 Hours</span>
+                  <span class="font-display text-xl font-bold text-white tabular-nums">₹249</span>
+                </button>
+                <button
+                  type="button"
+                  onclick="quickSelectPlan('standard', 'ps5-3h')"
+                  class="group flex w-full min-h-[48px] items-center justify-between rounded-lg border border-white/10 bg-white/[0.03] px-4 py-2.5 text-left transition-colors hover:border-cyan-400/60 hover:bg-cyan-400/10"
+                >
+                  <span class="text-sm font-medium text-slate-200 group-hover:text-white">3 Hours</span>
+                  <span class="font-display text-xl font-bold text-white tabular-nums">₹339</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="mt-5 border-t border-white/10 pt-4">
+              <div class="flex items-center justify-between text-sm">
+                <span class="text-slate-300">Extra Player</span>
+                <span class="font-display font-bold text-cyan-300 tabular-nums">+₹50/player</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3: Sim Racing -->
+          <div class="neon-card neon-card-pink flex flex-col justify-between rounded-xl p-6">
+            <div>
+              <div class="mb-4 flex items-center justify-between gap-2">
+                <h3 class="font-display text-lg font-bold text-pink-300">SIM RACING</h3>
+                <span class="text-xs font-medium text-slate-400">Cockpit Rig</span>
+              </div>
+              <div class="space-y-2.5">
+                <button
+                  type="button"
+                  onclick="quickSelectPlan('sim', 'sim-30m')"
+                  class="group flex w-full min-h-[48px] items-center justify-between rounded-lg border border-white/10 bg-white/[0.03] px-4 py-2.5 text-left transition-colors hover:border-pink-400/60 hover:bg-pink-500/10"
+                >
+                  <span class="text-sm font-medium text-slate-200 group-hover:text-white">30 Minutes</span>
+                  <span class="font-display text-xl font-bold text-white tabular-nums">₹149</span>
+                </button>
+                <button
+                  type="button"
+                  onclick="quickSelectPlan('sim', 'sim-1h')"
+                  class="group flex w-full min-h-[48px] items-center justify-between rounded-lg border border-white/10 bg-white/[0.03] px-4 py-2.5 text-left transition-colors hover:border-pink-400/60 hover:bg-pink-500/10"
+                >
+                  <span class="text-sm font-medium text-slate-200 group-hover:text-white">1 Hour</span>
+                  <span class="font-display text-xl font-bold text-white tabular-nums">₹249</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="mt-6 border-t border-white/10 pt-4">
+              <div class="flex items-center justify-between text-sm">
+                <span class="text-slate-300">Extra Player</span>
+                <span class="font-display font-bold text-pink-300 tabular-nums">+₹50/player</span>
+              </div>
+              <p class="mt-1.5 text-xs text-slate-400">
+                Force-feedback wheel, pedals &amp; bucket seat setup.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Happy Hours Banner -->
+        <div
+          class="mt-6 flex flex-col items-start justify-between gap-4 rounded-xl border border-cyan-400/40 bg-gradient-to-r from-cyan-500/15 via-purple-500/15 to-pink-500/15 p-5 sm:flex-row sm:items-center sm:p-6"
+        >
+          <div>
+            <p class="font-display text-lg font-extrabold tracking-wide text-white sm:text-xl">
+              HAPPY HOURS: <span class="text-yellow-400">25% OFF (10:00 AM – 3:00 PM)</span>
+            </p>
+            <p class="mt-1 text-sm text-slate-300">
+              Enjoy 25% off Standard PS5, Kids Zone, and Sim Racing sessions every day between 10:00 AM and 3:00 PM.
+            </p>
+          </div>
+          <button
+            type="button"
+            onclick="applyHappyHoursPromo()"
+            class="neon-gradient-btn inline-flex min-h-[44px] shrink-0 items-center justify-center rounded-lg px-5 py-2.5 text-sm font-bold text-slate-950 whitespace-nowrap transition-transform active:scale-[0.98]"
+          >
+            Apply 25% Happy Hours
+          </button>
+        </div>
+
+        <!-- Gaming Passes Section -->
+        <div id="passes" class="mt-12 scroll-mt-20">
+          <div class="mb-5 flex flex-col gap-1 sm:flex-row sm:items-end sm:justify-between">
+            <div>
+              <h3 class="font-display text-xl font-bold text-white sm:text-2xl">
+                PASSES <span class="text-cyan-300">(1 HOUR/DAY)</span>
+              </h3>
+              <p class="mt-1 text-sm text-slate-400">
+                Multi-day value passes for regular players in Jatani. Click a pass to book it.
+              </p>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            <button
+              type="button"
+              onclick="quickSelectPlan('pass', 'pass-5h')"
+              class="neon-card flex flex-col justify-between rounded-xl p-5 text-left hover:border-cyan-400/60"
+            >
+              <div>
+                <p class="font-display text-lg font-bold text-white">5 Hour Pass</p>
+                <p class="mt-1 text-sm text-slate-300">10 Days Validity <span aria-hidden="true">·</span> 1 hr/day</p>
+              </div>
+              <p class="font-display mt-5 text-2xl font-extrabold text-cyan-300 tabular-nums">₹599</p>
+            </button>
+
+            <button
+              type="button"
+              onclick="quickSelectPlan('pass', 'pass-10h')"
+              class="neon-card flex flex-col justify-between rounded-xl p-5 text-left hover:border-purple-400/60"
+            >
+              <div>
+                <p class="font-display text-lg font-bold text-white">10 Hour Pass</p>
+                <p class="mt-1 text-sm text-slate-300">15 Days Validity <span aria-hidden="true">·</span> 1 hr/day</p>
+              </div>
+              <p class="font-display mt-5 text-2xl font-extrabold text-purple-300 tabular-nums">₹999</p>
+            </button>
+
+            <button
+              type="button"
+              onclick="quickSelectPlan('pass', 'pass-20h')"
+              class="neon-card flex flex-col justify-between rounded-xl p-5 text-left hover:border-pink-400/60"
+            >
+              <div>
+                <p class="font-display text-lg font-bold text-white">20 Hour Pass</p>
+                <p class="mt-1 text-sm text-slate-300">30 Days Validity <span aria-hidden="true">·</span> 1.5 hrs/day</p>
+              </div>
+              <p class="font-display mt-5 text-2xl font-extrabold text-pink-300 tabular-nums">₹1,899</p>
+            </button>
+
+            <button
+              type="button"
+              onclick="quickSelectPlan('pass', 'pass-30h')"
+              class="neon-card neon-card-cyan flex flex-col justify-between rounded-xl p-5 text-left hover:border-yellow-400/70"
+            >
+              <div>
+                <p class="font-display text-lg font-bold text-white">30 Hour Pass</p>
+                <p class="mt-1 text-sm text-slate-300">45 Days Validity <span aria-hidden="true">·</span> 2 hrs/day</p>
+              </div>
+              <p class="font-display mt-5 text-2xl font-extrabold text-yellow-400 tabular-nums">₹2,499</p>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Compact Featured Games Section (17 Games) -->
+      <section id="games" class="border-y border-white/10 bg-[#080a14] scroll-mt-20">
+        <div class="mx-auto max-w-6xl px-4 py-14 sm:px-6">
+          <div class="mb-6 flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between">
+            <div>
+              <h2 class="font-display text-2xl font-bold tracking-tight text-white sm:text-3xl">
+                FEATURED GAMES (17)
+              </h2>
+              <p class="mt-1.5 text-sm text-slate-300">
+                PlayStation 5 &amp; Sim-Racing Lineup — Click any game card below to pre-select it in your WhatsApp booking.
+              </p>
+            </div>
+
+            <!-- Category Filter Tabs -->
+            <div
+              class="flex flex-wrap items-center gap-1.5 rounded-lg border border-white/10 bg-[#06070d] p-1"
+              role="tablist"
+              aria-label="Game categories"
+            >
+              <button
+                type="button"
+                role="tab"
+                aria-selected="true"
+                data-filter="all"
+                onclick="filterGames('all')"
+                class="filter-tab min-h-[38px] rounded-md bg-cyan-400 px-3 py-1.5 text-xs font-bold text-slate-950 whitespace-nowrap transition-colors"
+              >
+                All Games (17)
+              </button>
+              <button
+                type="button"
+                role="tab"
+                aria-selected="false"
+                data-filter="racing"
+                onclick="filterGames('racing')"
+                class="filter-tab min-h-[38px] rounded-md px-3 py-1.5 text-xs font-semibold text-slate-300 whitespace-nowrap transition-colors hover:text-white"
+              >
+                Racing &amp; Sim (2)
+              </button>
+              <button
+                type="button"
+                role="tab"
+                aria-selected="false"
+                data-filter="action"
+                onclick="filterGames('action')"
+                class="filter-tab min-h-[38px] rounded-md px-3 py-1.5 text-xs font-semibold text-slate-300 whitespace-nowrap transition-colors hover:text-white"
+              >
+                Action &amp; Open World (10)
+              </button>
+              <button
+                type="button"
+                role="tab"
+                aria-selected="false"
+                data-filter="fighting"
+                onclick="filterGames('fighting')"
+                class="filter-tab min-h-[38px] rounded-md px-3 py-1.5 text-xs font-semibold text-slate-300 whitespace-nowrap transition-colors hover:text-white"
+              >
+                Fighting &amp; Sports (5)
+              </button>
+            </div>
+          </div>
+
+          <!-- Compact 5-column Desktop Game Grid -->
+          <div
+            id="games-grid"
+            class="grid grid-cols-2 gap-2.5 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5"
+          >
+            <!-- Rendered by JS from canonical 17-game list -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Interactive WhatsApp Slot Booking Calculator -->
+      <section id="booking" class="mx-auto max-w-6xl px-4 py-14 sm:px-6 scroll-mt-20">
+        <div class="mb-8">
+          <p class="mb-1 text-xs font-semibold tracking-wider text-pink-400 uppercase">Instant Slot Reservation</p>
+          <h2 class="font-display text-2xl font-bold tracking-tight text-white sm:text-3xl">
+            WhatsApp Slot Booking Calculator
+          </h2>
+          <p class="mt-1.5 text-sm text-slate-400">
+            Configure your station, players, game, and timing to get an instant price estimate and pre-filled WhatsApp message.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 gap-6 lg:grid-cols-12">
+          <!-- Left: Controls -->
+          <div class="neon-card rounded-xl p-5 sm:p-6 lg:col-span-7">
+            <div class="space-y-5">
+              <!-- Station / Pass Type -->
+              <div>
+                <label class="mb-2 block text-xs font-semibold tracking-wide text-slate-300 uppercase">
+                  1. Station / Pass Type
+                </label>
+                <div class="grid grid-cols-2 gap-2 sm:grid-cols-4" id="station-buttons">
+                  <button
+                    type="button"
+                    data-station="standard"
+                    onclick="setStation('standard')"
+                    class="station-btn min-h-[44px] rounded-lg border border-cyan-400 bg-cyan-400/15 px-3 py-2 text-xs font-bold text-cyan-200 whitespace-nowrap transition-colors"
+                  >
+                    Standard PS5
+                  </button>
+                  <button
+                    type="button"
+                    data-station="kids"
+                    onclick="setStation('kids')"
+                    class="station-btn min-h-[44px] rounded-lg border border-white/10 bg-white/[0.03] px-3 py-2 text-xs font-semibold text-slate-300 whitespace-nowrap transition-colors hover:border-white/25"
+                  >
+                    Kids Zone (5–12)
+                  </button>
+                  <button
+                    type="button"
+                    data-station="sim"
+                    onclick="setStation('sim')"
+                    class="station-btn min-h-[44px] rounded-lg border border-white/10 bg-white/[0.03] px-3 py-2 text-xs font-semibold text-slate-300 whitespace-nowrap transition-colors hover:border-white/25"
+                  >
+                    Sim Racing
+                  </button>
+                  <button
+                    type="button"
+                    data-station="pass"
+                    onclick="setStation('pass')"
+                    class="station-btn min-h-[44px] rounded-lg border border-white/10 bg-white/[0.03] px-3 py-2 text-xs font-semibold text-slate-300 whitespace-nowrap transition-colors hover:border-white/25"
+                  >
+                    Gaming Pass
+                  </button>
+                </div>
+              </div>
+
+              <!-- Duration / Tier & Extra Players -->
+              <div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
+                <div>
+                  <label for="duration-select" class="mb-2 block text-xs font-semibold tracking-wide text-slate-300 uppercase">
+                    2. Duration / Pass Plan
+                  </label>
+                  <select
+                    id="duration-select"
+                    onchange="updateCalculation()"
+                    class="min-h-[44px] w-full rounded-lg border border-white/15 bg-[#06070d] px-3 py-2.5 text-sm text-white focus:border-cyan-400 focus:outline-none"
+                  ></select>
+                </div>
+
+                <div>
+                  <label class="mb-2 block text-xs font-semibold tracking-wide text-slate-300 uppercase">
+                    3. Extra Players (+₹50/player)
+                  </label>
+                  <div class="flex min-h-[44px] items-center justify-between rounded-lg border border-white/15 bg-[#06070d] px-3 py-1.5">
+                    <button
+                      type="button"
+                      id="extra-dec-btn"
+                      onclick="changeExtraPlayers(-1)"
+                      aria-label="Decrease extra players"
+                      class="flex h-8 w-8 items-center justify-center rounded-md border border-white/15 bg-white/5 text-base font-bold text-white transition-colors hover:border-cyan-400/50 disabled:opacity-40"
+                    >
+                      −
+                    </button>
+                    <div class="text-center">
+                      <span id="extra-players-count" class="font-display text-base font-bold text-white tabular-nums">0</span>
+                      <span id="extra-players-note" class="ml-1.5 text-xs text-slate-400">extra</span>
+                    </div>
+                    <button
+                      type="button"
+                      id="extra-inc-btn"
+                      onclick="changeExtraPlayers(1)"
+                      aria-label="Increase extra players"
+                      class="flex h-8 w-8 items-center justify-center rounded-md border border-white/15 bg-white/5 text-base font-bold text-white transition-colors hover:border-cyan-400/50 disabled:opacity-40"
+                    >
+                      +
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Happy Hours Toggle & Preferred Game -->
+              <div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
+                <div>
+                  <label class="mb-2 block text-xs font-semibold tracking-wide text-slate-300 uppercase">
+                    4. Happy Hours (10 AM – 3 PM)
+                  </label>
+                  <button
+                    type="button"
+                    id="happy-hours-toggle"
+                    role="switch"
+                    aria-checked="false"
+                    onclick="toggleHappyHours()"
+                    class="flex min-h-[44px] w-full items-center justify-between rounded-lg border border-white/15 bg-[#06070d] px-3.5 py-2 text-left transition-colors hover:border-cyan-400/50"
+                  >
+                    <span class="text-sm font-medium text-slate-200">Apply 25% OFF</span>
+                    <span
+                      id="happy-hours-indicator"
+                      class="inline-flex h-6 w-11 shrink-0 items-center rounded-full bg-slate-700 p-0.5 transition-colors"
+                    >
+                      <span
+                        id="happy-hours-knob"
+                        class="h-5 w-5 translate-x-0 rounded-full bg-white transition-transform"
+                      ></span>
+                    </span>
+                  </button>
+                  <p id="happy-hours-hint" class="mt-1 hidden text-xs text-amber-300">
+                    Happy Hours 25% discount applies to hourly sessions only.
+                  </p>
+                </div>
+
+                <div>
+                  <label for="game-select" class="mb-2 block text-xs font-semibold tracking-wide text-slate-300 uppercase">
+                    5. Preferred Game
+                  </label>
+                  <select
+                    id="game-select"
+                    onchange="handleGameDropdownChange()"
+                    class="min-h-[44px] w-full rounded-lg border border-white/15 bg-[#06070d] px-3 py-2.5 text-sm text-white focus:border-cyan-400 focus:outline-none"
+                  ></select>
+                </div>
+              </div>
+
+              <!-- Date, Time & Optional Player Name -->
+              <div class="grid grid-cols-1 gap-4 sm:grid-cols-3">
+                <div>
+                  <label for="booking-date" class="mb-2 block text-xs font-semibold tracking-wide text-slate-300 uppercase">
+                    6. Date
+                  </label>
+                  <input
+                    type="date"
+                    id="booking-date"
+                    onchange="updateCalculation()"
+                    class="min-h-[44px] w-full rounded-lg border border-white/15 bg-[#06070d] px-3 py-2 text-sm text-white focus:border-cyan-400 focus:outline-none"
+                  />
+                </div>
+                <div>
+                  <label for="booking-time" class="mb-2 block text-xs font-semibold tracking-wide text-slate-300 uppercase">
+                    7. Start Time
+                  </label>
+                  <input
+                    type="time"
+                    id="booking-time"
+                    value="16:00"
+                    onchange="updateCalculation()"
+                    class="min-h-[44px] w-full rounded-lg border border-white/15 bg-[#06070d] px-3 py-2 text-sm text-white focus:border-cyan-400 focus:outline-none"
+                  />
+                </div>
+                <div>
+                  <label for="player-name" class="mb-2 block text-xs font-semibold tracking-wide text-slate-300 uppercase">
+                    Your Name (Optional)
+                  </label>
+                  <input
+                    type="text"
+                    id="player-name"
+                    placeholder="e.g. Rohan"
+                    oninput="updateCalculation()"
+                    class="min-h-[44px] w-full rounded-lg border border-white/15 bg-[#06070d] px-3 py-2 text-sm text-white placeholder:text-slate-500 focus:border-cyan-400 focus:outline-none"
+                  />
+                </div>
+              </div>
+
+              <!-- Target WhatsApp Number -->
+              <div>
+                <label class="mb-2 block text-xs font-semibold tracking-wide text-slate-300 uppercase">
+                  8. Send Booking To WhatsApp Number
+                </label>
+                <div class="grid grid-cols-1 gap-2 sm:grid-cols-2">
+                  <button
+                    type="button"
+                    data-phone="9692714454"
+                    onclick="setWhatsappPhone('9692714454')"
+                    class="phone-btn flex min-h-[44px] items-center justify-center gap-2 rounded-lg border border-cyan-400 bg-cyan-400/15 px-4 py-2 text-sm font-bold text-cyan-200 tabular-nums transition-colors"
+                  >
+                    +91 9692714454 (Primary)
+                  </button>
+                  <button
+                    type="button"
+                    data-phone="9776133999"
+                    onclick="setWhatsappPhone('9776133999')"
+                    class="phone-btn flex min-h-[44px] items-center justify-center gap-2 rounded-lg border border-white/10 bg-white/[0.03] px-4 py-2 text-sm font-semibold text-slate-300 tabular-nums transition-colors hover:border-white/25"
+                  >
+                    +91 9776133999 (Alternate)
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Live Summary & WhatsApp Action -->
+          <div class="neon-card neon-card-cyan flex flex-col justify-between rounded-xl p-5 sm:p-6 lg:col-span-5">
+            <div>
+              <div class="flex items-baseline justify-between border-b border-white/10 pb-4">
+                <div>
+                  <p class="text-xs font-semibold tracking-wide text-slate-400 uppercase">Estimated Total</p>
+                  <div class="mt-1 flex items-baseline gap-2.5">
+                    <span id="total-price" class="font-display text-3xl font-black text-cyan-300 tabular-nums sm:text-4xl">₹149</span>
+                    <span id="original-price" class="hidden text-sm text-slate-500 line-through tabular-nums">₹149</span>
+                  </div>
+                </div>
+                <span id="discount-note" class="hidden text-xs font-semibold text-yellow-400">25% Happy Hours Applied</span>
+              </div>
+
+              <!-- Line Breakdown -->
+              <dl class="mt-4 space-y-2 text-sm">
+                <div class="flex justify-between gap-2">
+                  <dt class="text-slate-400">Plan</dt>
+                  <dd id="summary-plan" class="text-right font-medium text-white">Standard PS5 — 1 Hour</dd>
+                </div>
+                <div class="flex justify-between gap-2">
+                  <dt class="text-slate-400">Base Rate</dt>
+                  <dd id="summary-base" class="font-medium text-white tabular-nums">₹149</dd>
+                </div>
+                <div class="flex justify-between gap-2">
+                  <dt class="text-slate-400">Extra Players</dt>
+                  <dd id="summary-extra" class="font-medium text-white tabular-nums">None (₹0)</dd>
+                </div>
+                <div class="flex justify-between gap-2">
+                  <dt class="text-slate-400">Game</dt>
+                  <dd id="summary-game" class="text-right font-medium text-cyan-200">Decide at Venue</dd>
+                </div>
+              </dl>
+
+              <!-- Live WhatsApp Message Preview -->
+              <div class="mt-5">
+                <p class="mb-2 text-xs font-semibold tracking-wide text-slate-400 uppercase">
+                  WhatsApp Message Preview
+                </p>
+                <pre
+                  id="message-preview"
+                  class="max-h-48 overflow-y-auto whitespace-pre-wrap rounded-lg border border-white/10 bg-[#06070d] p-3.5 font-sans text-xs leading-relaxed text-slate-200"
+                ></pre>
+              </div>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="mt-6 space-y-2.5">
+              <a
+                id="whatsapp-link"
+                href="#"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="neon-gradient-btn flex min-h-[48px] w-full items-center justify-center gap-2 rounded-lg px-5 py-3 text-sm font-bold text-slate-950 transition-transform active:scale-[0.98]"
+              >
+                Send Booking on WhatsApp
+              </a>
+              <button
+                type="button"
+                id="copy-msg-btn"
+                onclick="copyBookingMessage()"
+                class="flex min-h-[44px] w-full items-center justify-center rounded-lg border border-white/15 bg-white/[0.04] px-4 py-2.5 text-xs font-semibold text-slate-200 transition-colors hover:border-cyan-400/50 hover:text-white"
+              >
+                Copy Booking Message
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- House Rules & Find Us in Jatani -->
+      <section id="location" class="border-t border-white/10 bg-[#080a14] scroll-mt-20">
+        <div class="mx-auto max-w-6xl px-4 py-14 sm:px-6">
+          <div class="grid grid-cols-1 gap-6 lg:grid-cols-12">
+            <!-- House Rules -->
+            <div class="neon-card neon-card-purple flex flex-col justify-between rounded-xl p-6 lg:col-span-5">
+              <div>
+                <p class="mb-1 text-xs font-semibold tracking-wider text-purple-300 uppercase">House Rules</p>
+                <h2 class="font-display text-2xl font-bold text-white">Arena Etiquette</h2>
+                <p class="mt-2 text-sm text-slate-300">
+                  Keep our DualSense controllers and racing rigs crisp for every player in Jatani:
+                </p>
+
+                <ul class="mt-5 space-y-3">
+                  <li class="rounded-lg border border-yellow-400/30 bg-yellow-400/5 p-4">
+                    <p class="font-display text-base font-bold text-yellow-400">
+                      1. Eat First, Play Next.
+                    </p>
+                    <p class="mt-1 text-xs text-slate-300">
+                      Grab a Bite, Win the Fight! Finish snacks and drinks at the lounge area before starting your session.
+                    </p>
+                  </li>
+                  <li class="rounded-lg border border-pink-400/30 bg-pink-500/5 p-4">
+                    <p class="font-display text-base font-bold text-pink-300">
+                      2. Controller has allergy to food and drinks.
+                    </p>
+                    <p class="mt-1 text-xs text-slate-300">
+                      Keep controllers, headsets, and sim wheels grease-free and dry during play.
+                    </p>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="mt-6 border-t border-white/10 pt-4 text-sm text-slate-300">
+                <p class="font-semibold text-white">Direct Contact — Jatani, Odisha</p>
+                <div class="mt-2 flex flex-wrap items-center gap-x-4 gap-y-1">
+                  <a href="tel:+919692714454" class="font-semibold text-cyan-300 tabular-nums hover:underline">9692714454</a>
+                  <span aria-hidden="true" class="text-slate-600">·</span>
+                  <a href="tel:+919776133999" class="font-semibold text-pink-300 tabular-nums hover:underline">9776133999</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Find Us in Jatani -->
+            <div class="neon-card neon-card-cyan rounded-xl p-6 lg:col-span-7">
+              <div class="mb-4 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+                <div>
+                  <p class="mb-1 text-xs font-semibold tracking-wider text-cyan-300 uppercase">Visit the Zone</p>
+                  <h2 class="font-display text-2xl font-bold text-white">Find Us in Jatani</h2>
+                  <p class="mt-1 text-sm text-slate-300">NEXORA Gaming Zone, Jatani, Khordha, Odisha 752050</p>
+                </div>
+              </div>
+
+              <div class="overflow-hidden rounded-lg border border-white/15 bg-[#06070d]">
+                <iframe
+                  title="NEXORA Gaming Zone Location Map in Jatani, Odisha"
+                  src="https://maps.google.com/maps?q=Jatani,Odisha&t=&z=14&ie=UTF8&iwloc=&output=embed"
+                  class="h-64 w-full border-0 sm:h-72"
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                  allowfullscreen
+                ></iframe>
+              </div>
+
+              <div class="mt-4 flex flex-wrap items-center gap-3">
+                <a
+                  href="https://www.google.com/maps/search/?api=1&query=Jatani,+Odisha"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="neon-gradient-btn inline-flex min-h-[44px] items-center justify-center rounded-lg px-5 py-2.5 text-sm font-bold text-slate-950 whitespace-nowrap transition-transform active:scale-[0.98]"
+                >
+                  Open in Google Maps
+                </a>
+                <button
+                  type="button"
+                  id="copy-address-btn"
+                  onclick="copyAddress()"
+                  class="inline-flex min-h-[44px] items-center justify-center rounded-lg border border-white/15 bg-white/[0.04] px-5 py-2.5 text-sm font-semibold text-slate-200 whitespace-nowrap transition-colors hover:border-cyan-400/50 hover:text-white"
+                >
+                  Copy Address
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-white/10 bg-[#06070d]">
+      <div class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-6 px-4 py-10 text-center sm:px-6 md:flex-row md:text-left">
+        <div class="flex flex-col items-center gap-2 md:items-start">
+          <div class="logo-crop-box w-32">
+            <img
+              src="/assets/aistudio/logo_e340b3f9.png"
+              alt="NEXORA Gaming Zone"
+              class="logo-crop-img"
+              onerror="handleLogoError(this)"
+            />
+            <div class="logo-svg-fallback hidden h-full w-full items-center gap-2">
+              <svg viewBox="0 0 180 64" class="h-full w-full" aria-hidden="true">
+                <defs>
+                  <linearGradient id="nexGradFooter" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="#00e5ff" />
+                    <stop offset="50%" stop-color="#a855f7" />
+                    <stop offset="100%" stop-color="#ec4899" />
+                  </linearGradient>
+                </defs>
+                <circle cx="28" cy="32" r="22" fill="#0c0f1d" stroke="url(#nexGradFooter)" stroke-width="2.5" />
+                <path d="M19 42V22l18 20V22" fill="none" stroke="url(#nexGradFooter)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+                <rect x="20" y="30" width="16" height="8" rx="4" fill="#06070d" stroke="#00e5ff" stroke-width="1.5" />
+                <text x="58" y="40" fill="url(#nexGradFooter)" font-family="Orbitron, sans-serif" font-weight="800" font-size="22" letter-spacing="1.5">NEXORA</text>
+              </svg>
+            </div>
+          </div>
+          <p class="text-xs text-slate-400">
+            More Than Just a Game Zone.. It's Your Ultimate Hangout! <span aria-hidden="true">·</span> Grab a Bite, Win the Fight!
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-xs text-slate-400">
+          <span>Jatani, Odisha</span>
+          <span aria-hidden="true">·</span>
+          <a href="tel:+919692714454" class="text-slate-200 tabular-nums hover:text-cyan-300">9692714454</a>
+          <span aria-hidden="true">/</span>
+          <a href="tel:+919776133999" class="text-slate-200 tabular-nums hover:text-pink-300">9776133999</a>
+          <span aria-hidden="true">·</span>
+          <a href="#rates" class="hover:text-white">Rates</a>
+          <a href="#games" class="hover:text-white">Games</a>
+          <a href="#booking" class="hover:text-white">Book Slot</a>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // Logo resilient fallback: /assets/aistudio/logo_e340b3f9.png -> logo.png -> inline SVG
+      function handleLogoError(img) {
+        if (!img.dataset.triedLocal) {
+          img.dataset.triedLocal = '1';
+          img.src = 'logo.png';
+          return;
+        }
+        img.classList.add('hidden');
+        var fallback = img.parentElement.querySelector('.logo-svg-fallback');
+        if (fallback) {
+          fallback.classList.remove('hidden');
+          fallback.classList.add('flex');
+        }
+      }
+
+      // Canonical 17 Featured Games
+      var GAMES = [
+        { title: 'Gran Turismo 7 (Sim Rig)', category: 'racing', categoryLabel: 'Racing & Sim', station: 'sim' },
+        { title: 'Forza Horizon', category: 'racing', categoryLabel: 'Racing & Sim', station: 'sim' },
+        { title: 'Spider-Man 2', category: 'action', categoryLabel: 'Action & Open World', station: 'standard' },
+        { title: 'GTA V', category: 'action', categoryLabel: 'Action & Open World', station: 'standard' },
+        { title: 'GTA VI', category: 'action', categoryLabel: 'Action & Open World', station: 'standard' },
+        { title: 'Resident Evil Requiem', category: 'action', categoryLabel: 'Action & Open World', station: 'standard' },
+        { title: "Marvel's Wolverine", category: 'action', categoryLabel: 'Action & Open World', station: 'standard' },
+        { title: '007 First Light', category: 'action', categoryLabel: 'Action & Open World', station: 'standard' },
+        { title: 'Metal Gear Solid', category: 'action', categoryLabel: 'Action & Open World', station: 'standard' },
+        { title: 'God of War Ragnarök', category: 'action', categoryLabel: 'Action & Open World', station: 'standard' },
+        { title: 'Split Fiction', category: 'action', categoryLabel: 'Action & Open World', station: 'standard' },
+        { title: 'Call of Duty: Modern Warfare 4', category: 'action', categoryLabel: 'Action & Open World', station: 'standard' },
+        { title: 'Mortal Kombat Ultimate', category: 'fighting', categoryLabel: 'Fighting & Sports', station: 'standard' },
+        { title: 'WWE 2K26', category: 'fighting', categoryLabel: 'Fighting & Sports', station: 'standard' },
+        { title: 'Tekken 8', category: 'fighting', categoryLabel: 'Fighting & Sports', station: 'standard' },
+        { title: 'Marvel Tōkon: Fighting Souls', category: 'fighting', categoryLabel: 'Fighting & Sports', station: 'standard' },
+        { title: 'Street Fighter 7', category: 'fighting', categoryLabel: 'Fighting & Sports', station: 'standard' }
+      ];
+
+      var PLANS = {
+        standard: {
+          label: 'Standard PS5',
+          allowsExtra: true,
+          allowsHappyHours: true,
+          options: [
+            { id: 'ps5-1h', label: '1 Hour', price: 149 },
+            { id: 'ps5-2h', label: '2 Hours', price: 249 },
+            { id: 'ps5-3h', label: '3 Hours', price: 339 }
+          ]
+        },
+        kids: {
+          label: 'Kids Zone (5–12)',
+          allowsExtra: true,
+          allowsHappyHours: true,
+          options: [
+            { id: 'kids-1h', label: '1 Hour', price: 79 }
+          ]
+        },
+        sim: {
+          label: 'Sim Racing',
+          allowsExtra: true,
+          allowsHappyHours: true,
+          options: [
+            { id: 'sim-30m', label: '30 Minutes', price: 149 },
+            { id: 'sim-1h', label: '1 Hour', price: 249 }
+          ]
+        },
+        pass: {
+          label: 'Gaming Pass',
+          allowsExtra: false,
+          allowsHappyHours: false,
+          options: [
+            { id: 'pass-5h', label: '5 Hour — 10 Days (1 hr/day)', price: 599 },
+            { id: 'pass-10h', label: '10 Hour — 15 Days (1 hr/day)', price: 999 },
+            { id: 'pass-20h', label: '20 Hour — 30 Days (1.5 hrs/day)', price: 1899 },
+            { id: 'pass-30h', label: '30 Hour — 45 Days (2 hrs/day)', price: 2499 }
+          ]
+        }
+      };
+
+      var state = {
+        activeFilter: 'all',
+        selectedGame: '',
+        station: 'standard',
+        extraPlayers: 0,
+        happyHours: false,
+        whatsappPhone: '9692714454',
+        latestMessage: ''
+      };
+
+      function renderGamesGrid() {
+        var grid = document.getElementById('games-grid');
+        var list = GAMES.filter(function (g) {
+          return state.activeFilter === 'all' || g.category === state.activeFilter;
+        });
+
+        grid.innerHTML = list
+          .map(function (game) {
+            var isSelected = state.selectedGame === game.title;
+            var isSim = game.station === 'sim';
+            var borderClass = isSelected
+              ? 'border-cyan-400 bg-cyan-400/15 ring-1 ring-cyan-400/60'
+              : 'border-white/10 bg-[#0c0f1d] hover:border-cyan-400/50 hover:bg-[#12162b]';
+            var platformText = isSim ? 'Sim Rig' : 'PS5';
+            var categoryShort =
+              game.category === 'racing'
+                ? 'Racing'
+                : game.category === 'action'
+                ? 'Action'
+                : 'Fighting';
+
+            return (
+              '<button type="button" onclick="selectGameCard(\'' +
+              game.title.replace(/'/g, "\\'") +
+              '\')" class="group flex min-h-[78px] flex-col justify-between rounded-lg border p-3 text-left transition-colors ' +
+              borderClass +
+              '">' +
+              '<div class="flex items-center justify-between gap-1 text-[11px] text-slate-400">' +
+              '<span>' +
+              categoryShort +
+              ' · ' +
+              platformText +
+              '</span>' +
+              (isSelected ? '<span class="font-semibold text-cyan-300">Selected</span>' : '') +
+              '</div>' +
+              '<p class="mt-1.5 text-xs font-semibold leading-snug text-white group-hover:text-cyan-200 sm:text-[13px]">' +
+              game.title +
+              '</p>' +
+              '</button>'
+            );
+          })
+          .join('');
+      }
+
+      function filterGames(category) {
+        state.activeFilter = category;
+        var tabs = document.querySelectorAll('.filter-tab');
+        tabs.forEach(function (tab) {
+          var active = tab.dataset.filter === category;
+          tab.setAttribute('aria-selected', active ? 'true' : 'false');
+          if (active) {
+            tab.classList.add('bg-cyan-400', 'text-slate-950', 'font-bold');
+            tab.classList.remove('text-slate-300', 'font-semibold');
+          } else {
+            tab.classList.remove('bg-cyan-400', 'text-slate-950', 'font-bold');
+            tab.classList.add('text-slate-300', 'font-semibold');
+          }
+        });
+        renderGamesGrid();
+      }
+
+      function populateGameSelect() {
+        var select = document.getElementById('game-select');
+        var optionsHtml = '<option value="">Decide at Venue</option>';
+        GAMES.forEach(function (game) {
+          optionsHtml += '<option value="' + game.title.replace(/"/g, '&quot;') + '">' + game.title + '</option>';
+        });
+        select.innerHTML = optionsHtml;
+      }
+
+      function populateDurationSelect(preferredOptionId) {
+        var plan = PLANS[state.station];
+        var select = document.getElementById('duration-select');
+        select.innerHTML = plan.options
+          .map(function (opt) {
+            return '<option value="' + opt.id + '">' + opt.label + ' — ₹' + opt.price.toLocaleString('en-IN') + '</option>';
+          })
+          .join('');
+        if (preferredOptionId) {
+          select.value = preferredOptionId;
+        }
+      }
+
+      function setStation(station, preferredOptionId) {
+        state.station = station;
+        var buttons = document.querySelectorAll('.station-btn');
+        buttons.forEach(function (btn) {
+          var active = btn.dataset.station === station;
+          if (active) {
+            btn.className =
+              'station-btn min-h-[44px] rounded-lg border border-cyan-400 bg-cyan-400/15 px-3 py-2 text-xs font-bold text-cyan-200 whitespace-nowrap transition-colors';
+          } else {
+            btn.className =
+              'station-btn min-h-[44px] rounded-lg border border-white/10 bg-white/[0.03] px-3 py-2 text-xs font-semibold text-slate-300 whitespace-nowrap transition-colors hover:border-white/25';
+          }
+        });
+
+        var plan = PLANS[station];
+        if (!plan.allowsExtra) {
+          state.extraPlayers = 0;
+        }
+        populateDurationSelect(preferredOptionId);
+        syncControlsState();
+        updateCalculation();
+      }
+
+      function syncControlsState() {
+        var plan = PLANS[state.station];
+        var decBtn = document.getElementById('extra-dec-btn');
+        var incBtn = document.getElementById('extra-inc-btn');
+        var countEl = document.getElementById('extra-players-count');
+        var noteEl = document.getElementById('extra-players-note');
+        var hhHint = document.getElementById('happy-hours-hint');
+
+        countEl.textContent = state.extraPlayers;
+        decBtn.disabled = !plan.allowsExtra || state.extraPlayers <= 0;
+        incBtn.disabled = !plan.allowsExtra || state.extraPlayers >= 3;
+        noteEl.textContent = plan.allowsExtra ? 'extra' : 'N/A on Pass';
+
+        if (state.happyHours && !plan.allowsHappyHours) {
+          hhHint.classList.remove('hidden');
+        } else {
+          hhHint.classList.add('hidden');
+        }
+      }
+
+      function changeExtraPlayers(delta) {
+        if (!PLANS[state.station].allowsExtra) return;
+        state.extraPlayers = Math.max(0, Math.min(3, state.extraPlayers + delta));
+        syncControlsState();
+        updateCalculation();
+      }
+
+      function toggleHappyHours(forceState) {
+        state.happyHours = typeof forceState === 'boolean' ? forceState : !state.happyHours;
+        var btn = document.getElementById('happy-hours-toggle');
+        var indicator = document.getElementById('happy-hours-indicator');
+        var knob = document.getElementById('happy-hours-knob');
+        btn.setAttribute('aria-checked', state.happyHours ? 'true' : 'false');
+
+        if (state.happyHours) {
+          indicator.classList.remove('bg-slate-700');
+          indicator.classList.add('bg-cyan-400');
+          knob.classList.add('translate-x-5');
+          knob.classList.remove('translate-x-0');
+          btn.classList.add('border-cyan-400/70');
+        } else {
+          indicator.classList.add('bg-slate-700');
+          indicator.classList.remove('bg-cyan-400');
+          knob.classList.remove('translate-x-5');
+          knob.classList.add('translate-x-0');
+          btn.classList.remove('border-cyan-400/70');
+        }
+        syncControlsState();
+        updateCalculation();
+      }
+
+      function applyHappyHoursPromo() {
+        if (state.station === 'pass') {
+          setStation('standard', 'ps5-1h');
+        }
+        toggleHappyHours(true);
+        var timeInput = document.getElementById('booking-time');
+        if (timeInput) {
+          timeInput.value = '12:00';
+        }
+        updateCalculation();
+        document.getElementById('booking').scrollIntoView({ behavior: 'smooth' });
+      }
+
+      function quickSelectPlan(station, optionId) {
+        setStation(station, optionId);
+        document.getElementById('booking').scrollIntoView({ behavior: 'smooth' });
+      }
+
+      function selectGameCard(title) {
+        state.selectedGame = title;
+        document.getElementById('game-select').value = title;
+        var matched = GAMES.find(function (g) {
+          return g.title === title;
+        });
+        if (matched) {
+          setStation(matched.station);
+        } else {
+          updateCalculation();
+        }
+        renderGamesGrid();
+        document.getElementById('booking').scrollIntoView({ behavior: 'smooth' });
+      }
+
+      function handleGameDropdownChange() {
+        var select = document.getElementById('game-select');
+        var title = select.value;
+        state.selectedGame = title;
+        var matched = GAMES.find(function (g) {
+          return g.title === title;
+        });
+        if (matched) {
+          if (matched.station === 'sim' && state.station !== 'sim') {
+            setStation('sim');
+          } else if (matched.station === 'standard' && state.station === 'sim') {
+            setStation('standard');
+          } else {
+            updateCalculation();
+          }
+        } else {
+          updateCalculation();
+        }
+        renderGamesGrid();
+      }
+
+      function setWhatsappPhone(phone) {
+        state.whatsappPhone = phone;
+        var buttons = document.querySelectorAll('.phone-btn');
+        buttons.forEach(function (btn) {
+          var active = btn.dataset.phone === phone;
+          if (active) {
+            btn.className =
+              'phone-btn flex min-h-[44px] items-center justify-center gap-2 rounded-lg border border-cyan-400 bg-cyan-400/15 px-4 py-2 text-sm font-bold text-cyan-200 tabular-nums transition-colors';
+          } else {
+            btn.className =
+              'phone-btn flex min-h-[44px] items-center justify-center gap-2 rounded-lg border border-white/10 bg-white/[0.03] px-4 py-2 text-sm font-semibold text-slate-300 tabular-nums transition-colors hover:border-white/25';
+          }
+        });
+        updateCalculation();
+      }
+
+      function formatTime12h(timeStr) {
+        if (!timeStr) return 'Flexible';
+        var parts = timeStr.split(':');
+        if (parts.length < 2) return timeStr;
+        var h = parseInt(parts[0], 10);
+        var m = parts[1];
+        var suffix = h >= 12 ? 'PM' : 'AM';
+        var hour12 = h % 12 || 12;
+        return hour12 + ':' + m + ' ' + suffix;
+      }
+
+      function updateCalculation() {
+        var plan = PLANS[state.station];
+        var durationSelect = document.getElementById('duration-select');
+        var selectedOpt =
+          plan.options.find(function (o) {
+            return o.id === durationSelect.value;
+          }) || plan.options[0];
+
+        var basePrice = selectedOpt.price;
+        var extraCost = plan.allowsExtra ? state.extraPlayers * 50 : 0;
+        var subtotal = basePrice + extraCost;
+
+        var discountApplied = state.happyHours && plan.allowsHappyHours;
+        var finalTotal = discountApplied ? Math.round(subtotal * 0.75) : subtotal;
+
+        // Update UI numerals
+        document.getElementById('total-price').textContent = '₹' + finalTotal.toLocaleString('en-IN');
+        var origEl = document.getElementById('original-price');
+        var discNoteEl = document.getElementById('discount-note');
+        if (discountApplied) {
+          origEl.textContent = '₹' + subtotal.toLocaleString('en-IN');
+          origEl.classList.remove('hidden');
+          discNoteEl.classList.remove('hidden');
+        } else {
+          origEl.classList.add('hidden');
+          discNoteEl.classList.add('hidden');
+        }
+
+        document.getElementById('summary-plan').textContent = plan.label + ' — ' + selectedOpt.label;
+        document.getElementById('summary-base').textContent = '₹' + basePrice.toLocaleString('en-IN');
+        document.getElementById('summary-extra').textContent =
+          plan.allowsExtra && state.extraPlayers > 0
+            ? state.extraPlayers + ' (+₹' + extraCost.toLocaleString('en-IN') + ')'
+            : 'None (₹0)';
+
+        var gameLabel = state.selectedGame || 'Decide at Venue';
+        document.getElementById('summary-game').textContent = gameLabel;
+
+        var dateVal = document.getElementById('booking-date').value || 'Today';
+        var timeVal = formatTime12h(document.getElementById('booking-time').value);
+        var nameVal = document.getElementById('player-name').value.trim();
+
+        var lines = [
+          'NEXORA Gaming Zone - Slot Booking (Jatani, Odisha)',
+          '----------------------------------------',
+          nameVal ? 'Player Name: ' + nameVal : null,
+          'Station / Plan: ' + plan.label + ' (' + selectedOpt.label + ')',
+          'Preferred Game: ' + gameLabel,
+          plan.allowsExtra ? 'Extra Players: ' + state.extraPlayers + ' (+Rs.' + extraCost + ')' : null,
+          'Date & Time: ' + dateVal + ' at ' + timeVal,
+          discountApplied ? 'Happy Hours (10 AM - 3 PM): 25% OFF Applied' : null,
+          'Estimated Total: Rs.' + finalTotal.toLocaleString('en-IN'),
+          '----------------------------------------',
+          'Please confirm slot availability. Thank you!'
+        ].filter(Boolean);
+
+        var messageText = lines.join('\n');
+        state.latestMessage = messageText;
+        document.getElementById('message-preview').textContent = messageText;
+
+        var waUrl =
+          'https://api.whatsapp.com/send?phone=91' +
+          state.whatsappPhone +
+          '&text=' +
+          encodeURIComponent(messageText);
+        document.getElementById('whatsapp-link').href = waUrl;
+      }
+
+      function copyTextWithFallback(text, onDone) {
+        if (navigator.clipboard && window.isSecureContext) {
+          navigator.clipboard.writeText(text).then(onDone).catch(function () {
+            legacyCopy(text, onDone);
+          });
+        } else {
+          legacyCopy(text, onDone);
+        }
+      }
+
+      function legacyCopy(text, onDone) {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          document.execCommand('copy');
+        } catch (e) {}
+        document.body.removeChild(ta);
+        onDone();
+      }
+
+      function copyBookingMessage() {
+        var btn = document.getElementById('copy-msg-btn');
+        copyTextWithFallback(state.latestMessage, function () {
+          btn.textContent = 'Copied Booking Message!';
+          btn.classList.add('border-cyan-400', 'text-cyan-300');
+          setTimeout(function () {
+            btn.textContent = 'Copy Booking Message';
+            btn.classList.remove('border-cyan-400', 'text-cyan-300');
+          }, 2200);
+        });
+      }
+
+      function copyAddress() {
+        var btn = document.getElementById('copy-address-btn');
+        var addr = 'NEXORA Gaming Zone, Jatani, Khordha, Odisha 752050';
+        copyTextWithFallback(addr, function () {
+          btn.textContent = 'Address Copied!';
+          btn.classList.add('border-cyan-400', 'text-cyan-300');
+          setTimeout(function () {
+            btn.textContent = 'Copy Address';
+            btn.classList.remove('border-cyan-400', 'text-cyan-300');
+          }, 2200);
+        });
+      }
+
+      // Initialize on load
+      (function init() {
+        var today = new Date();
+        var yyyy = today.getFullYear();
+        var mm = String(today.getMonth() + 1).padStart(2, '0');
+        var dd = String(today.getDate()).padStart(2, '0');
+        document.getElementById('booking-date').value = yyyy + '-' + mm + '-' + dd;
+
+        populateGameSelect();
+        renderGamesGrid();
+        setStation('standard', 'ps5-1h');
+      })();
+    </script>
+  </body>
+</html>

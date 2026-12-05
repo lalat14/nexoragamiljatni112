@@ -1,0 +1,6 @@
+{
+  "name": "NEXORA Gaming Zone — Jatani, Odisha",
+  "description": "NEXORA Gaming Zone in Jatani, Odisha. PS5 gaming, Sim Racing, Kids Zone, Gaming Passes, 17 featured games, and instant WhatsApp slot booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
